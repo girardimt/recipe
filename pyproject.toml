@@ -1,0 +1,11 @@
+[project]
+name = "recipe"
+version = "0.1.0"
+description = "A recipe and meal-prep planning app (Django + HTMX + Alpine + SQLite)"
+requires-python = ">=3.11"
+dependencies = [
+    "django>=5.0,<6.0",
+]
+
+[tool.uv]
+package = false
